@@ -1,5 +1,7 @@
 ### Hi there 👋
 
+![3D-stad av mina commits](profile-3d-contrib/profile-night-rainbow.svg)
+
 <!--
 **LoveChef/LoveChef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
