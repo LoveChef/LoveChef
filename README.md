@@ -1,18 +1,14 @@
-### Hi there 👋
+## Hej, jag heter Love
 
-![3D-stad av mina commits](profile-3d-contrib/profile-night-rainbow.svg)
+Jag bygger webbappar, spel och små verktyg, mest i TypeScript, JavaScript och Python.
 
-<!--
-**LoveChef/LoveChef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Projekt
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Projekt | Vad det är | Byggt med |
+| --- | --- | --- |
+| [frosted-strand-shop](https://github.com/LoveChef/frosted-strand-shop) | Webbshop för Nacka Strand Customs, som säljer magnetiska hållare för registreringsskyltar | React, TypeScript, Tailwind, Supabase |
+| [LambV2](https://github.com/LoveChef/LambV2) | Spel som jag gjorde i grupp med Alexander, Mandus och Bartosz | Python |
+| [polishndelser-webb](https://github.com/LoveChef/polishndelser-webb) | Webbapp med inloggning och bilduppladdning | Node, Express, EJS, MongoDB |
+| [kompletterings-projekt](https://github.com/LoveChef/kompletterings-projekt) | Sök bland filmer, serier och skådespelare via TMDB | Python |
+| [Energidryck](https://github.com/LoveChef/Energidryck) | Lista över energidrycker med en adminsida för att redigera dem | Node, Express, MongoDB |
+| [PRY-app](https://github.com/LoveChef/PRY-app) | Enkel Flutter-app med mörkt tema | Dart, Flutter |
