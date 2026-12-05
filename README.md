@@ -12,3 +12,9 @@ Jag bygger webbappar, spel och små verktyg, mest i TypeScript, JavaScript och P
 | [kompletterings-projekt](https://github.com/LoveChef/kompletterings-projekt) | Sök bland filmer, serier och skådespelare via TMDB | Python |
 | [Energidryck](https://github.com/LoveChef/Energidryck) | Lista över energidrycker med en adminsida för att redigera dem | Node, Express, MongoDB |
 | [PRY-app](https://github.com/LoveChef/PRY-app) | Enkel Flutter-app med mörkt tema | Dart, Flutter |
+
+### Teknik
+
+- **Språk:** TypeScript, JavaScript, Python, Dart
+- **Frontend:** React, Tailwind, EJS, Flutter
+- **Backend och data:** Node, Express, MongoDB, Supabase
